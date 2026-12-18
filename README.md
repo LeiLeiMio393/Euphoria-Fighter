@@ -1,3 +1,9 @@
+**Changelog:**
+
+- 0.0.0.1: The very first version, no gameplay mechanics implemented yet.
+
+[Everything below this line is to not be changed.]
+
 # EUPHORIA FIGHTER
 ## Master Production Directive — Game Development & Creative Direction
 
