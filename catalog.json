@@ -1,0 +1,11 @@
+{
+  "cast": [
+    {"key":"ha_yul", "name":"Jin Ha-yul",  "weapon":"Crescent saber", "age":26, "feet":[-65,55], "enamel":"c73241", "gleam":"ffbb87"},
+    {"key":"seol_a", "name":"Baek Seol-a", "weapon":"Lunar scythe",   "age":29, "feet":[-32,37], "enamel":"5955ad", "gleam":"a4ebff"},
+    {"key":"na_rae", "name":"Yun Na-rae",   "weapon":"Twin war fans", "age":28, "feet":[-21,41], "enamel":"458344", "gleam":"dcff61"}
+  ],
+  "stages": [
+    {"key":"crossing", "name":"Midnight Crossing", "air":"rain", "accent":"9beeff"},
+    {"key":"solstice", "name":"Solstice Hall", "air":"ember", "accent":"ffc55e"}
+  ]
+}
